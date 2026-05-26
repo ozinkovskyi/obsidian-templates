@@ -1,0 +1,19 @@
+name: lint-templates
+on:
+  pull_request:
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check templater syntax balance
+        run: |
+          # Each <% should have matching %>. Cheap but catches the common error.
+          for f in templates/*.md; do
+            opens=$(grep -o '<%' "$f" | wc -l)
+            closes=$(grep -o '%>' "$f" | wc -l)
+            if [ "$opens" != "$closes" ]; then
+              echo "$f: unbalanced templater delimiters ($opens open vs $closes close)"
+              exit 1
+            fi
+          done
