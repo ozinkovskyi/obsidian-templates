@@ -38,3 +38,7 @@ Used in `daily-note.md` for the "carry over from yesterday" section.
 
 - Don't nest more than 2 levels of `<%* %>` logic. If your template has branching logic, write a snippet under `snippets/` and call it.
 - Don't put unsanitized prompted input into headings (anchors break). If you must, run it through `replace(/[^a-z0-9-]/gi, "-")`.
+
+## Linked-mode warning
+
+If you put the `idea.md` template behind a hotkey, make sure the hotkey doesn't conflict with Obsidian's built-in `Ctrl+T I` (insert italic). I rebound to `Ctrl+Alt+I`.
