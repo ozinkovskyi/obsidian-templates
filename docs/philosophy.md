@@ -33,3 +33,7 @@ I bounced off Obsidian three times before this template pack worked. The failure
 - I rarely look at backlinks
 
 My vault is a writing tool. The templates exist to reduce the friction of starting to write.
+
+## Quick reference card (planned)
+
+A single-page PDF cheat sheet showing the hotkeys + when to reach for each template. Markdown source under `docs/cheat-sheet.md`, exported via Pandoc on release. Not yet built.
